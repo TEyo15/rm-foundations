@@ -1,0 +1,6 @@
+name = "rm-foundations"
+defaultTargets = ["RMFoundations"]
+
+[[lean_lib]]
+name = "RMFoundations"
+roots = ["RM_Foundations"]
