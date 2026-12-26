@@ -63,12 +63,12 @@ Checked: 23 December 2026, Lean 4.34.1. `lake build` completed with no errors an
 
 ## Papers
 
-- T. Eyo, *Foundations of Relational Mathematics I: The Formal System*, doi:10.5281/zenodo.TBD-F1
-- T. Eyo, *Foundations of Relational Mathematics II: Arithmetic at Closure*, doi:10.5281/zenodo.TBD-F2
+- T. Eyo, *Foundations of Relational Mathematics I: The Formal System*, doi:10.5281/zenodo.25592020
+- T. Eyo, *Foundations of Relational Mathematics II: Arithmetic at Closure*, doi:10.5281/zenodo.25592153
 
 ## How to cite
 
-T. Eyo, *rm-foundations: Lean 4 formalization for the Foundations of Relational Mathematics*, 2026, doi:10.5281/zenodo.TBD-CODE-FND
+T. Eyo, *rm-foundations: Lean 4 formalization for the Foundations of Relational Mathematics*, 2026, doi:10.5281/zenodo.25585750
 
 ## Licence
 
